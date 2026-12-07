@@ -2,6 +2,11 @@
 (function () {
   'use strict';
 
+  /* keep URLs clean: never show /index.html in the address bar */
+  if (/\/index\.html$/.test(location.pathname)) {
+    history.replaceState(null, '', location.pathname.replace(/index\.html$/, '') + location.search + location.hash);
+  }
+
   var toast = document.getElementById('toast');
   var toastTimer = null;
 
