@@ -546,3 +546,8 @@ p{margin:0 0 1em}
 /* FAQ: single clean column (final) */
 .faq-grid{grid-template-columns:1fr;gap:8px;max-width:820px;margin:0 auto}
 .faq-grid details{padding:13px 16px;border-radius:10px}
+
+/* footer: three columns after removing Site column */
+.footer-widgets{grid-template-columns:1.6fr 1fr 1fr;gap:40px}
+@media (max-width:900px){.footer-widgets{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.footer-widgets{grid-template-columns:1fr}}
