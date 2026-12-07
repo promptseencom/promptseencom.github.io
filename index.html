@@ -59,81 +59,202 @@
   </div>
 </header>
 
-<main id="main">
-  <section class="hero-wrap">
-    <div class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow-pill">Free · No sign-up · New post weekly</p>
-        <h1>Every viral <span class="hl">AI photo prompt</span>, written like a real photo.</h1>
-        <p class="lead">Prompt Seen publishes one carefully written collection at a time — couples, winter looks, festivals and DPs — each prompt tested so your face stays yours and the result stops looking AI-generated.</p>
+<div class="hero-wrap">
+  <div class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow-pill">Free · No sign-up · Updated weekly</p>
+      <h1>Every viral <span class="hl">AI photo prompt</span>, in one place.</h1>
+      <p class="lead">Trending edits, romantic couples, winter looks and festival portraits — written and tested for ChatGPT, Gemini and Nano Banana, then built to keep your face intact.</p>
 
-        <div class="chips">
-                      <a class="chip" href="couples-prompts/">Couples Prompts</a>
-                      <a class="chip" href="trending-prompts/">Trending Prompts</a>
-                      <a class="chip" href="video-prompts/">Video Prompts</a>
-                      <a class="chip" href="image-prompts/">Image Prompts</a>
-                  </div>
+      <form class="hero-search" role="search" onsubmit="return false;">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+        <input id="q" type="search" placeholder="Search: couples, winter, video…" aria-label="Search prompts">
+        <button type="button" id="searchBtn">Search</button>
+      </form>
 
-        <ul class="trust">
-          <li>1 published post</li>
-          <li>ChatGPT, Gemini &amp; Nano Banana</li>
-          <li>Identity-locked prompts</li>
-        </ul>
+      <div class="chips">
+                  <a class="chip" href="#categories">couples prompts</a>
+                  <a class="chip" href="#categories">trending prompts</a>
+                  <a class="chip" href="#categories">video prompts</a>
+                  <a class="chip" href="#categories">image prompts</a>
+              </div>
+
+      <ul class="trust">
+        <li>1 published post</li>
+        <li>4 categories</li>
+        <li>3 AI tools covered</li>
+      </ul>
+    </div>
+
+    <aside class="hero-cards" aria-label="Latest post">
+      <a class="hero-card hero-card-feature" href="winter-couple-prompts/">
+        <span class="hero-card-thumb" aria-hidden="true"><img src="winter-couple-prompts/winter-couple-1.jpg" alt="" width="820" height="1458" loading="lazy"></span>
+        <span class="hero-card-body">
+          <span class="hero-card-count">Latest · Couples Prompts</span>
+          <strong>Winter Couple AI Photo Prompts (5 Free, Copy &amp; Paste)</strong>
+          <small>Five winter couple prompts for ChatGPT and Gemini: a snowy hill station hug, a cafe window date, a snowfall street walk, a cabin fireplace and a mountain selfie. Upload one photo of the two of you and both faces stay the same.</small>
+          <span class="hero-card-link">Read the post →</span>
+        </span>
+      </a>
+    </aside>
+  </div>
+</div>
+
+<div class="site-content">
+  <div class="content-area">
+
+    <section class="section" id="latest">
+      <div class="section-head">
+        <p class="eyebrow-pill">Latest</p>
+        <h2>New prompts, written and tested</h2>
+        <p class="section-sub">One collection at a time: real example images, the full copy-paste prompt for each look, and the lines that keep faces intact.</p>
       </div>
-
-      <div class="hero-cards">
-        <a class="hero-card hero-card-feature" href="winter-couple-prompts/">
-          <span class="hero-card-thumb" aria-hidden="true"><img src="winter-couple-prompts/winter-couple-1.jpg" alt="" width="820" height="1458" loading="lazy"></span>
-          <span class="hero-card-body">
-            <span class="hero-card-count">Latest · Couples Prompts</span>
-            <strong>Winter Couple AI Photo Prompts (5 Free, Copy &amp; Paste)</strong>
-            <small>Five winter couple prompts for ChatGPT and Gemini: a snowy hill station hug, a cafe window date, a snowfall street walk, a cabin fireplace and a mountain selfie. Upload one photo of the two of you and both faces stay the same.</small>
-            <span class="hero-card-link">Read the post →</span>
+      <div class="post-list">
+                <a class="post-card" href="winter-couple-prompts/">
+          <img src="winter-couple-prompts/winter-couple-1.jpg" alt="Winter Couple AI Photo Prompts preview" loading="lazy" width="820" height="1458">
+          <span class="post-card-body">
+            <span class="post-card-cat">Couples Prompts</span>
+            <h2>Winter Couple AI Photo Prompts (5 Free, Copy &amp; Paste)</h2>
+            <p>Five winter couple prompts for ChatGPT and Gemini: a snowy hill station hug, a cafe window date, a snowfall street walk, a cabin fireplace and a mountain selfie. Upload one photo of the two of you and both faces stay the same.</p>
+            <span class="post-card-meta">8 December 2026 · 6 min read</span>
+            <span class="post-card-more">Read the post →</span>
           </span>
         </a>
+              </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-head">
+        <p class="eyebrow-pill">Categories</p>
+        <h2>Browse by category</h2>
+        <p class="section-sub">Categories with published prompts are live. The rest open as soon as their first collection is written.</p>
       </div>
-    </div>
-  </section>
+      <div class="hero-cards cat-tiles">
+                <a class="hero-card" href="couples-prompts/">
+          <span class="hero-card-thumb" aria-hidden="true">C</span>
+          <span class="hero-card-body">
+            <span class="hero-card-count">1 post</span>
+            <strong>Couples Prompts</strong>
+            <small>Romantic, winter and wedding-day edits for two people</small>
+            <span class="hero-card-link">Open category →</span>
+          </span>
+        </a>
+                <a class="hero-card" href="trending-prompts/">
+          <span class="hero-card-thumb" aria-hidden="true">T</span>
+          <span class="hero-card-body">
+            <span class="hero-card-count">Coming soon</span>
+            <strong>Trending Prompts</strong>
+            <small>The looks filling Instagram and Pinterest this week</small>
+            <span class="hero-card-link">Open category →</span>
+          </span>
+        </a>
+                <a class="hero-card" href="video-prompts/">
+          <span class="hero-card-thumb" aria-hidden="true">V</span>
+          <span class="hero-card-body">
+            <span class="hero-card-count">Coming soon</span>
+            <strong>Video Prompts</strong>
+            <small>Reels, transitions and AI video scenes</small>
+            <span class="hero-card-link">Open category →</span>
+          </span>
+        </a>
+                <a class="hero-card" href="image-prompts/">
+          <span class="hero-card-thumb" aria-hidden="true">I</span>
+          <span class="hero-card-body">
+            <span class="hero-card-count">Coming soon</span>
+            <strong>Image Prompts</strong>
+            <small>Portraits, DPs and profile-picture looks</small>
+            <span class="hero-card-link">Open category →</span>
+          </span>
+        </a>
+              </div>
+    </section>
 
-  <div class="site-content single-col">
-    <div class="content-area">
+    <section class="section faq-section" id="faq">
+      <div class="section-head">
+        <p class="eyebrow-pill">FAQ</p>
+        <h2>Questions people ask</h2>
+      </div>
+      <div class="faq-grid">
+        <details open><summary>Is Prompt Seen free?</summary><p>Yes. Every prompt on the site is free to copy, with no sign-up and no credit card.</p></details>
+        <details><summary>Which AI tools do these prompts work with?</summary><p>ChatGPT image mode, Google Gemini and Nano Banana. The identity lines also work in most other photo editors with small wording changes.</p></details>
+        <details><summary>Will the photo still look like me?</summary><p>Every prompt opens with a facial identity lock that tells the model to keep your face, skin tone and hair unchanged, and to change only outfit, light and background.</p></details>
+        <details><summary>Can I use these for client work?</summary><p>Yes. Copy, edit and use them commercially — just do not resell this page as-is.</p></details>
+      </div>
+    </section>
 
-      <section class="section" id="categories">
-        <div class="section-head">
-          <p class="eyebrow-pill">Categories</p>
-          <h2>Browse by category</h2>
-          <p class="section-sub">Only categories with published prompts are shown. New ones appear here the moment their first post goes live.</p>
+  </div><!-- .content-area -->
+
+  <aside class="sidebar" aria-label="Sidebar">
+
+    <section class="widget">
+      <h2 class="widget-title">Search prompts</h2>
+      <form class="widget-search" role="search" onsubmit="return false;">
+        <input id="qs" type="search" placeholder="Couples, winter, video…" aria-label="Search prompts in sidebar">
+        <button type="submit" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+        </button>
+      </form>
+    </section>
+
+    <section class="widget widget-about">
+      <h2 class="widget-title">About Prompt Seen</h2>
+      <div class="about-card">
+        <img src="icon-192.png" alt="Prompt Seen icon" width="56" height="56" loading="lazy">
+        <div>
+          <strong>Prompt Seen</strong>
+          <p>A free library of copy-paste AI photo prompts. No sign-up, no trial — open a prompt, copy it, paste it into ChatGPT or Gemini with your own photo.</p>
         </div>
-        <div class="hero-cards cat-tiles">
-                    <a class="hero-card" href="couples-prompts/">
-            <span class="hero-card-thumb" aria-hidden="true">C</span>
-            <span class="hero-card-body">
-              <span class="hero-card-count">1 post</span>
-              <strong>Couples Prompts</strong>
-              <small>Romantic, winter and wedding-day edits for two people</small>
-              <span class="hero-card-link">Open category →</span>
-            </span>
-          </a>
-                  </div>
-      </section>
+      </div>
+      <ul class="about-list">
+        <li>1 published post</li>
+        <li>Written for real photos of real people</li>
+        <li>Updated every week</li>
+      </ul>
+    </section>
 
-      <section class="section faq-section" id="faq">
-        <div class="section-head">
-          <p class="eyebrow-pill">FAQ</p>
-          <h2>Questions people ask</h2>
-        </div>
-        <div class="faq-grid">
-          <details open><summary>Is Prompt Seen free?</summary><p>Yes. Every prompt on the site is free to copy, with no sign-up and no credit card.</p></details>
-          <details><summary>Which AI tools do these prompts work with?</summary><p>ChatGPT image mode, Google Gemini and Nano Banana. The identity lines also work in most other photo editors with small wording changes.</p></details>
-          <details><summary>Will the photo still look like me?</summary><p>Every prompt opens with a facial identity lock that tells the model to keep your face, skin tone and hair unchanged, and to change only outfit, light and background.</p></details>
-          <details><summary>Can I use the results commercially?</summary><p>Yes. Copy, edit and use them commercially — just do not resell the page as-is.</p></details>
-        </div>
-      </section>
+    <section class="widget">
+      <h2 class="widget-title">Categories</h2>
+      <ul class="widget-cats">
+                <li><a href="couples-prompts/">Couples Prompts</a><span class="count">1</span></li>
+                <li><a href="trending-prompts/">Trending Prompts</a><span class="count">0</span></li>
+                <li><a href="video-prompts/">Video Prompts</a><span class="count">0</span></li>
+                <li><a href="image-prompts/">Image Prompts</a><span class="count">0</span></li>
+              </ul>
+    </section>
 
-    </div>
-  </div>
-</main>
+    <section class="widget">
+      <h2 class="widget-title">Latest post</h2>
+      <ol class="widget-popular">
+        <li><a href="winter-couple-prompts/">Winter Couple AI Photo Prompts (5 Free, Copy &amp; Paste)</a></li>
+      </ol>
+    </section>
 
+    <section class="widget widget-cta">
+      <h2 class="widget-title">Winter couple prompts</h2>
+      <p>Five snowy scenes that keep both faces exactly the same.</p>
+      <a class="btn btn-primary" href="winter-couple-prompts/">Open the post</a>
+    </section>
+
+  </aside>
+</div><!-- .site-content -->
+
+<script>
+(function(){
+  var boxes=[document.getElementById('q'),document.getElementById('qs')];
+  function filter(v){
+    v=(v||'').trim().toLowerCase();
+    document.querySelectorAll('.cat-tiles .hero-card').forEach(function(c){
+      c.style.display = (!v || c.textContent.toLowerCase().indexOf(v)>-1) ? '' : 'none';
+    });
+  }
+  boxes.forEach(function(b){ if(!b) return; b.addEventListener('input', function(){ filter(b.value); }); });
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    var first=document.querySelector('.cat-tiles .hero-card:not([style*="none"])');
+    if(first) first.scrollIntoView({behavior:'smooth',block:'center'});
+  });
+  document.querySelectorAll('.widget-search').forEach(function(f){ f.addEventListener('submit', function(e){ e.preventDefault(); var v=f.querySelector('input').value; filter(v); document.getElementById('categories').scrollIntoView({behavior:'smooth'}); }); });
+})();
+</script>
 <footer class="site-footer">
   <div class="footer-widgets">
     <div class="footer-col footer-brand">
