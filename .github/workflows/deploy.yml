@@ -1,0 +1,45 @@
+name: Deploy Prompt Seen
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/deploy.yml'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download static site
+        run: |
+          mkdir -p /tmp/site
+          curl -fsSL "https://8123-ih8bkykc7mhq2uypoiubf-4f947c2e.us5.manus.computer/site.tar.gz" -o /tmp/site.tgz
+          tar xzf /tmp/site.tgz -C /tmp/site
+          ls -la /tmp/site
+      - name: Commit site into repository
+        run: |
+          find . -mindepth 1 -maxdepth 1 ! -name .git ! -name .github ! -name .nojekyll -exec rm -rf {} +
+          cp -r /tmp/site/. .
+          git config user.name "Prompt Seen"
+          git config user.email "sameermalik191484@gmail.com"
+          git add -A
+          git commit -m "Deploy Prompt Seen static site" || echo "nothing to commit"
+          git push
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: /tmp/site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
