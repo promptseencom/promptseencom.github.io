@@ -25,9 +25,65 @@
 <script type="application/ld+json">
 {
     "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Prompt Seen",
-    "url": "https://promptseencom.github.io/"
+    "@graph": [
+        {
+            "@type": "WebSite",
+            "name": "Prompt Seen",
+            "alternateName": "PromptSeen",
+            "url": "https://promptseencom.github.io/"
+        },
+        {
+            "@type": "Organization",
+            "name": "Prompt Seen",
+            "url": "https://promptseencom.github.io/",
+            "logo": "https://promptseencom.github.io/icon-512.png"
+        },
+        {
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "What does Prompt Seen mean?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Prompt Seen is the name of this website: a free library of copy-paste AI photo prompts for ChatGPT, Gemini and Nano Banana. Every post shows example images next to the exact prompt, so you can see the look before you copy it."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "What are Prompt Seen AI photo prompts used for?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "They are used to restyle your own photos with AI. You pick a look, copy the prompt, attach your photo in ChatGPT or Gemini and generate. The prompt controls the outfit, light, background and camera look."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Will the AI photo still look like me?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. Every Prompt Seen prompt opens with a facial identity lock that tells the model to keep your face, skin tone and hair unchanged, and to change only the outfit, light and background."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Are Prompt Seen prompts free?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. Every prompt on Prompt Seen is free to copy, with no sign-up and no credit card."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Can I use the generated photos commercially?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. Copy, edit and use the prompts and the results commercially — just do not resell this page as-is."
+                    }
+                }
+            ]
+        }
+    ]
 }</script>
 </head>
 <body class="ps-front-page">
@@ -95,8 +151,8 @@
     <section class="section" id="latest">
       <div class="section-head">
         <p class="eyebrow-pill">Latest</p>
-        <h2>New prompts, written and tested</h2>
-        <p class="section-sub">One collection at a time: real example images, the full copy-paste prompt for each look, and the lines that keep faces intact.</p>
+        <h2>Latest AI photo prompts for ChatGPT &amp; Gemini</h2>
+        <p class="section-sub">One tested collection at a time: real example images, the full copy-paste prompt for each look, and the identity lines that keep your face intact.</p>
       </div>
       <div class="post-list">
                 <a class="post-card" href="winter-couple-prompts/">
@@ -115,8 +171,8 @@
     <section class="section" id="categories">
       <div class="section-head">
         <p class="eyebrow-pill">Categories</p>
-        <h2>Browse by category</h2>
-        <p class="section-sub">Categories with published prompts are live. The rest open as soon as their first collection is written.</p>
+        <h2>Browse AI photo prompt categories</h2>
+        <p class="section-sub">Couples, trending, video and image prompts — every category collects tested, copy-paste prompts for ChatGPT and Gemini. New ones open as soon as their first collection is written.</p>
       </div>
       <div class="hero-cards cat-tiles">
                 <a class="hero-card" href="couples-prompts/">
@@ -158,17 +214,56 @@
               </div>
     </section>
 
+    <section class="section" id="what-is">
+      <div class="section-head">
+        <p class="eyebrow-pill">About</p>
+        <h2>What is Prompt Seen?</h2>
+      </div>
+      <div class="prose">
+        <p><strong>Prompt Seen is a free library of trending AI photo prompts</strong> for ChatGPT and Google Gemini — the exact wording behind the cinematic portraits, cartoon avatars, festival edits and couple photos going viral on Instagram right now.</p>
+        <p>An AI photo prompt is a written description that tells ChatGPT's image mode or Gemini exactly how to restyle a photo: the lighting, the pose, the background and the mood. Getting that wording right usually takes trial and error. Prompt Seen skips that step — every prompt here is written and run through the tools first, so the result already looks close to the preview before you copy it.</p>
+        <p>Most styles on Prompt Seen are identity-preserving. You attach one clear photo of your own face, the prompt changes the styling around it, and your features stay recognisable. There is no account, no paywall and no prompt-writing skill needed: pick a look, copy it, paste it, generate.</p>
+      </div>
+    </section>
+
+    <section class="section" id="how-to">
+      <div class="section-head">
+        <p class="eyebrow-pill">How it works</p>
+        <h2>How to use a Prompt Seen prompt (ChatGPT &amp; Gemini)</h2>
+      </div>
+      <ol class="how-steps">
+        <li><span>01</span><strong>Pick a look</strong><p>Open a post and choose the style you want — winter couple, cinematic portrait, festival or cartoon.</p></li>
+        <li><span>02</span><strong>Copy the prompt</strong><p>Tap Copy under the example image. The full prompt is on your clipboard in one tap.</p></li>
+        <li><span>03</span><strong>Paste it with your photo</strong><p>Open ChatGPT image mode or Gemini, attach one clear photo of yourself and paste the prompt.</p></li>
+        <li><span>04</span><strong>Adjust and share</strong><p>If something is off, change one detail at a time — light, outfit or background — then keep the result.</p></li>
+      </ol>
+    </section>
+
+    <section class="section" id="why">
+      <div class="section-head">
+        <p class="eyebrow-pill">Why us</p>
+        <h2>Why use Prompt Seen for AI photo prompts?</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card"><strong>No sign-up, ever</strong><p>Nothing sits behind a login and there is no email form. Open a prompt, copy it, done.</p></div>
+        <div class="why-card"><strong>Actually current</strong><p>Posts are added when a style trends on Instagram, not on a fixed filler schedule.</p></div>
+        <div class="why-card"><strong>Cross-tool wording</strong><p>Written so the same prompt holds up in ChatGPT, Gemini and Nano Banana.</p></div>
+        <div class="why-card"><strong>Made for a phone</strong><p>Prompts copy cleanly on mobile, because that is where most people paste them.</p></div>
+      </div>
+    </section>
+
     <section class="section faq-section" id="faq">
       <div class="section-head">
         <p class="eyebrow-pill">FAQ</p>
-        <h2>Questions people ask</h2>
+        <h2>Prompt Seen FAQ: what people ask about AI photo prompts</h2>
       </div>
       <div class="faq-grid">
-        <details open><summary>Is Prompt Seen free?</summary><p>Yes. Every prompt on the site is free to copy, with no sign-up and no credit card.</p></details>
-        <details><summary>Which AI tools do these prompts work with?</summary><p>ChatGPT image mode, Google Gemini and Nano Banana. The identity lines also work in most other photo editors with small wording changes.</p></details>
-        <details><summary>Will the photo still look like me?</summary><p>Every prompt opens with a facial identity lock that tells the model to keep your face, skin tone and hair unchanged, and to change only outfit, light and background.</p></details>
-        <details><summary>Can I use these for client work?</summary><p>Yes. Copy, edit and use them commercially — just do not resell this page as-is.</p></details>
-      </div>
+                <details open><summary>What does Prompt Seen mean?</summary><p>Prompt Seen is the name of this website: a free library of copy-paste AI photo prompts for ChatGPT, Gemini and Nano Banana. Every post shows example images next to the exact prompt, so you can see the look before you copy it.</p></details>
+                <details><summary>What are Prompt Seen AI photo prompts used for?</summary><p>They are used to restyle your own photos with AI. You pick a look, copy the prompt, attach your photo in ChatGPT or Gemini and generate. The prompt controls the outfit, light, background and camera look.</p></details>
+                <details><summary>Will the AI photo still look like me?</summary><p>Yes. Every Prompt Seen prompt opens with a facial identity lock that tells the model to keep your face, skin tone and hair unchanged, and to change only the outfit, light and background.</p></details>
+                <details><summary>Are Prompt Seen prompts free?</summary><p>Yes. Every prompt on Prompt Seen is free to copy, with no sign-up and no credit card.</p></details>
+                <details><summary>Can I use the generated photos commercially?</summary><p>Yes. Copy, edit and use the prompts and the results commercially — just do not resell this page as-is.</p></details>
+              </div>
     </section>
 
   </div><!-- .content-area -->
