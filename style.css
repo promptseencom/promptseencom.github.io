@@ -393,7 +393,7 @@ p{margin:0 0 1em}
   width:66px;height:66px;border-radius:18px;display:flex;align-items:center;justify-content:center;
   border:0;flex:none;
 }
-.cat-tiles .cat-icon svg{width:34px;height:34px;filter:none}
+.cat-tiles .cat-icon svg{width:30px;height:30px;filter:none;stroke-width:1.9}
 .cat-icon-couples{background:#fff1e6;color:#ff6a00}
 .cat-icon-trending{background:#ffe9ec;color:#e63946}
 .cat-icon-video{background:#e9efff;color:#1f4bd8}
