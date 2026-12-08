@@ -73,6 +73,18 @@
   bindSearch(input);
   bindSearch(inputSide);
 
+  /* footer search form sends people back here with ?q= */
+  try {
+    var q0 = new URLSearchParams(location.search).get('q');
+    if (q0) {
+      if (input) input.value = q0;
+      if (inputSide) inputSide.value = q0;
+      runSearch(q0);
+      var latest = document.getElementById('latest');
+      if (latest) latest.scrollIntoView({ block: 'start' });
+    }
+  } catch (e) {}
+
   var searchBtn = document.getElementById('searchBtn');
   if (searchBtn && input) {
     searchBtn.addEventListener('click', function () {
