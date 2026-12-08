@@ -1,4 +1,4 @@
-/* Prompt Seen — front-end behaviour (vanilla JS, no dependencies) */
+/* Prompt Seen — front-end behavior (vanilla JS, no dependencies) */
 (function () {
   'use strict';
 

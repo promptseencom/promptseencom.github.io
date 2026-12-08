@@ -542,3 +542,28 @@ p{margin:0 0 1em}
 }
 .post-feature{margin:26px 0 8px}
 @media (max-width:900px){.post-feature{margin:18px 0 6px}}
+
+/* ---------- cross device: no fixed widths, touch friendly targets ---------- */
+.footer-widgets{grid-template-columns:1.5fr .9fr 1.2fr 1.1fr}
+.footer-widgets>*{min-width:0}
+@media (max-width:900px){.footer-widgets{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.footer-widgets{grid-template-columns:minmax(0,1fr)}}
+.footer-search-form input{width:100%;min-width:0}
+img,video,iframe{max-width:100%;height:auto}
+
+@media (max-width:900px),(hover:none){
+  .main-navigation ul a{min-height:44px;display:flex;align-items:center}
+  .main-navigation a.nav-cta{min-height:44px}
+  .menu-toggle{padding:12px}
+  .chip{min-height:40px;display:inline-flex;align-items:center}
+  .post-toc a{min-height:40px;display:inline-flex;align-items:center}
+  .btn-copy{min-height:38px;padding:8px 14px}
+  .faq-grid summary,.faq-list summary{min-height:44px;display:flex;align-items:center;gap:10px}
+  .faq-grid summary::after,.faq-list summary::after{float:none;margin-left:auto}
+  .footer-col a{display:inline-block;padding:5px 0}
+  .footer-search-form button,.hero-search button,.cookie-note button{min-height:44px}
+  .breadcrumbs a,.post-meta a,.blog-body p a{display:inline-block;padding:3px 0}
+  .widget-cats a{display:inline-block;padding:4px 0}
+  .post-card-more,.section-more a,.footer-cta{display:inline-block;padding:6px 0}
+}
+@media (max-width:900px),(hover:none){.team-link{display:inline-flex;align-items:center;min-height:44px}}
