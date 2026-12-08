@@ -416,3 +416,17 @@ p{margin:0 0 1em}
   .team-card{grid-template-columns:1fr;gap:16px}
   .team-photo{max-width:220px}
 }
+
+/* category tiles: icons instead of photos */
+.cat-tiles .cat-icon{
+  display:flex;align-items:center;justify-content:center;height:150px;
+  border-bottom:1px solid var(--line);color:#fff;
+}
+.cat-tiles .cat-icon svg{width:62px;height:62px;filter:drop-shadow(0 4px 10px rgba(23,35,61,.18))}
+.cat-icon-couples{background:radial-gradient(circle at 25% 20%,#ffb08a,#ff6a00 70%)}
+.cat-icon-trending{background:radial-gradient(circle at 25% 20%,#ff8f7a,#e63946 70%)}
+.cat-icon-video{background:radial-gradient(circle at 25% 20%,#8fb7ff,#1f4bd8 70%)}
+.cat-icon-image{background:radial-gradient(circle at 25% 20%,#7fd8c6,#0f8f78 70%)}
+.cat-tiles .hero-card:hover .cat-icon svg{transform:scale(1.08)}
+.cat-tiles .cat-icon svg{transition:transform .3s ease}
+@media (max-width:520px){.cat-tiles .cat-icon{height:130px}.cat-tiles .cat-icon svg{width:52px;height:52px}}
