@@ -397,3 +397,22 @@ p{margin:0 0 1em}
 .post-feature{position:relative;margin:30px 0 0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow-lg)}
 .post-feature img{width:100%;height:auto;display:block}
 .post-feature .collage-label{left:14px;bottom:14px}
+
+/* about page */
+.about-body .post-section p{font-size:16.5px;line-height:1.68;color:#3d424d;margin:0 0 14px}
+.about-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:26px}
+.about-stats div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 14px;text-align:center;box-shadow:var(--shadow)}
+.about-stats strong{display:block;font-family:var(--font-head);font-size:28px;color:var(--navy);line-height:1.1}
+.about-stats span{font-size:13px;color:var(--muted)}
+.team-grid{display:grid;gap:22px;margin-top:6px}
+.team-card{display:grid;grid-template-columns:190px minmax(0,1fr);gap:24px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow)}
+.team-photo{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:14px;display:block}
+.team-info h3{font-family:var(--font-head);font-size:22px;color:var(--navy);margin:0 0 4px;letter-spacing:-.02em}
+.team-role{font-size:13.5px;color:var(--orange-dark);font-weight:600;margin:0 0 12px}
+.team-info p{font-size:15.5px;line-height:1.62;color:#3d424d;margin:0 0 10px}
+.team-link{display:inline-block;margin-top:4px;font-size:14px;font-weight:600;color:var(--orange-dark)}
+@media (max-width:700px){
+  .about-stats{grid-template-columns:repeat(2,1fr)}
+  .team-card{grid-template-columns:1fr;gap:16px}
+  .team-photo{max-width:220px}
+}
