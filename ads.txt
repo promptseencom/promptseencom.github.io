@@ -1,0 +1,4 @@
+# Prompt Seen ads.txt
+# Google AdSense asks for one line here after the account is approved:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+# Replace pub-XXXXXXXXXXXXXXXX with the real publisher ID and remove the # above.

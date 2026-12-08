@@ -40,7 +40,7 @@
         var label = btn.innerHTML;
         btn.classList.add('copied');
         btn.textContent = 'Copied';
-        showToast('Prompt copied — paste it in ChatGPT or Gemini');
+        showToast('Prompt copied. Paste it in ChatGPT or Gemini');
         setTimeout(function () { btn.classList.remove('copied'); btn.innerHTML = label; }, 1800);
       });
     });
@@ -92,6 +92,23 @@
     });
     nav.querySelectorAll('a').forEach(function (a) {
       a.addEventListener('click', function () { nav.classList.remove('open'); });
+    });
+  }
+})();
+
+/* Cookie notice: only remembers that you closed it. */
+(function () {
+  var bar = document.getElementById('cookie-note');
+  if (!bar) return;
+  var KEY = 'ps-cookie-ok';
+  try {
+    if (localStorage.getItem(KEY)) { bar.remove(); return; }
+  } catch (e) {}
+  var btn = bar.querySelector('button');
+  if (btn) {
+    btn.addEventListener('click', function () {
+      try { localStorage.setItem(KEY, '1'); } catch (e) {}
+      bar.remove();
     });
   }
 })();
