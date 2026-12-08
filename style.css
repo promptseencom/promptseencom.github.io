@@ -487,3 +487,13 @@ p{margin:0 0 1em}
 .post-card h2{font-size:20px}
 .post-card-more{margin-top:14px}
 @media (max-width:700px){.post-list{grid-template-columns:1fr}}
+
+/* related prompts links */
+.more-links{list-style:none;padding:0;margin:0 0 14px}
+.more-links li{padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}
+.more-links li:last-child{border-bottom:0}
+.more-links a{font-family:var(--font-head);font-weight:700;color:var(--navy);text-decoration:none}
+.more-links a:hover{color:var(--orange-dark);text-decoration:underline}
+.more-links span{display:block;color:var(--muted);font-size:14.5px;margin-top:4px}
+.more-cat{font-size:15px;color:var(--muted)}
+.more-cat a{color:var(--orange-dark);font-weight:600}
