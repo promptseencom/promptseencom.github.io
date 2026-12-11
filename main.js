@@ -124,3 +124,26 @@
     });
   }
 })();
+
+/* language switcher (added on every page, English pages included) */
+(function () {
+  var nav = document.querySelector('.main-navigation');
+  if (!nav || nav.querySelector('.lang-switch')) return;
+  var path = location.pathname.replace(/index\.html$/, '');
+  var base = path.replace(/^\/(hi|ur)(\/|$)/, '/');
+  if (base === '') base = '/';
+  if (base.charAt(0) !== '/') base = '/' + base;
+  if (base.slice(-1) !== '/') base += '/';
+  var langs = [['en', base, 'EN'], ['hi', '/hi' + base, 'हिंदी'], ['ur', '/ur' + base, 'اردو']];
+  var cur = /^\/hi\//.test(path) ? 'hi' : (/^\/ur\//.test(path) ? 'ur' : 'en');
+  var box = document.createElement('div');
+  box.className = 'lang-switch';
+  langs.forEach(function (l) {
+    var a = document.createElement('a');
+    a.href = l[1]; a.hreflang = l[0]; a.lang = l[0]; a.textContent = l[2];
+    if (l[0] === cur) a.className = 'is-active';
+    box.appendChild(a);
+  });
+  var cta = nav.querySelector('.nav-cta');
+  if (cta) nav.insertBefore(box, cta); else nav.appendChild(box);
+})();

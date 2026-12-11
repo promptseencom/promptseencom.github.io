@@ -602,3 +602,23 @@ main:has(> .post-layout) > .post-layout{display:contents}
 @media (max-width:680px){
   .post-sidebar{grid-template-columns:minmax(0,1fr)}
 }
+
+/* ---------- language switcher + Hindi / Urdu versions ---------- */
+.lang-switch{display:flex;align-items:center;gap:4px;margin-right:10px;padding:4px;border-radius:999px;background:#fff3e6}
+.lang-switch a{padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600;color:#7a5a41;line-height:1;text-decoration:none}
+.lang-switch a:hover{color:var(--orange-dark)}
+.lang-switch a.is-active{background:#fff;color:var(--orange-dark);box-shadow:0 1px 3px #0001}
+@media (max-width:900px){.lang-switch{margin:8px 0;width:100%;justify-content:center}}
+
+html[lang="hi-IN"] body{font-family:'Noto Sans Devanagari',Inter,sans-serif;line-height:1.85}
+html[lang="hi-IN"] h1,html[lang="hi-IN"] h2,html[lang="hi-IN"] h3,html[lang="hi-IN"] .site-title,html[lang="hi-IN"] .hero-title{font-family:'Noto Sans Devanagari','Plus Jakarta Sans',sans-serif;line-height:1.4}
+html[lang="ur-PK"] body{font-family:'Noto Nastaliq Urdu','Noto Sans Arabic',Inter,serif;line-height:2.1}
+html[lang="ur-PK"] h1,html[lang="ur-PK"] h2,html[lang="ur-PK"] h3,html[lang="ur-PK"] .site-title{font-family:'Noto Nastaliq Urdu','Plus Jakarta Sans',serif;line-height:1.9}
+html[dir="rtl"] .breadcrumbs span{margin:0 6px}
+html[dir="rtl"] .lang-switch{margin-right:0;margin-left:10px}
+html[dir="rtl"] .widget-jump a,html[dir="rtl"] .widget-posts a,html[dir="rtl"] .breadcrumbs{direction:rtl;text-align:right}
+html[dir="rtl"] .post-meta,html[dir="rtl"] .post-standfirst,html[dir="rtl"] p,html[dir="rtl"] li{text-align:right}
+html[dir="rtl"] .btn-copy,html[dir="rtl"] pre{direction:ltr;text-align:left}
+html[dir="rtl"] .skip-link{left:auto;right:-9999px}
+html[dir="rtl"] .skip-link:focus{left:auto;right:12px}
+html[dir="rtl"] :is(h1,h2,h3,h4,p,li,summary,figcaption,blockquote){unicode-bidi:plaintext}
