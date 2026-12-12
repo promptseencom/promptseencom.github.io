@@ -1,0 +1,24 @@
+{
+ "name": "Prompt Seen: free AI photo prompts",
+ "short_name": "Prompt Seen",
+ "description": "Free AI photo prompts for ChatGPT and Gemini that you can copy and paste.",
+ "start_url": "/",
+ "display": "standalone",
+ "background_color": "#fff8f1",
+ "theme_color": "#c2410c",
+ "lang": "en",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
