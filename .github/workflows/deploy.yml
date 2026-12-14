@@ -32,8 +32,6 @@ jobs:
           ls -la /tmp/site
       - name: Apply and validate multilingual SEO
         run: python3 .github/scripts/seo_postprocess.py /tmp/site
-      - name: Apply and validate multilingual SEO
-        run: python3 .github/scripts/seo_postprocess.py /tmp/site
 
       - name: Commit site into repository
         run: |
