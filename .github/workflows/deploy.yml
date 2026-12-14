@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '.github/workflows/deploy.yml'
+      - '.github/scripts/seo_postprocess.py'
 permissions:
   contents: write
   pages: write
@@ -19,9 +20,18 @@ jobs:
       - name: Download static site
         run: |
           mkdir -p /tmp/site
-          curl -fsSL "https://8123-ih8bkykc7mhq2uypoiubf-4f947c2e.us5.manus.computer/site.tar.gz" -o /tmp/site.tgz
-          tar xzf /tmp/site.tgz -C /tmp/site
+          if curl -fsSL --retry 4 --retry-all-errors --retry-delay 5 --retry-max-time 60 "https://8123-ih8bkykc7mhq2uypoiubf-4f947c2e.us5.manus.computer/site.tar.gz" -o /tmp/site.tgz && tar -tzf /tmp/site.tgz >/dev/null; then
+            tar xzf /tmp/site.tgz -C /tmp/site
+          else
+            echo "::warning::Manus archive unavailable; deploying the last checked-in site snapshot."
+            rm -rf /tmp/site/*
+            cp -a . /tmp/site/
+            rm -rf /tmp/site/.git /tmp/site/.github
+          fi
+          touch /tmp/site/.nojekyll
           ls -la /tmp/site
+      - name: Apply and validate multilingual SEO
+        run: python3 .github/scripts/seo_postprocess.py /tmp/site
       - name: Apply and validate multilingual SEO
         run: python3 .github/scripts/seo_postprocess.py /tmp/site
 
