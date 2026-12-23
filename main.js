@@ -4,41 +4,45 @@
 (function(){
 "use strict";
 if(/\/(privacy-policy|terms|disclaimer|contact)(\/|$)/i.test(location.pathname)) return;
-var h=document.querySelector("h1");
+function banner(container, options, src, done){
+  window.atOptions=options;
+  var s=document.createElement("script");
+  s.src=src;s.async=false;s.setAttribute("data-cfasync","false");
+  s.onload=done;s.onerror=done;
+  container.appendChild(s);
+}
+var h=document.querySelector("h1"),top=null,box=null,native=null;
 if(h){
-  var top=document.createElement("div");
+  top=document.createElement("div");
   top.className="ps-ad ps-ad-leaderboard";
   top.setAttribute("aria-label","Advertisement");
   h.parentNode.insertBefore(top,h);
-  window.atOptions={key:"35cbdedd9c84a9d08ea0bed591ddaa75",format:"iframe",height:90,width:728,params:{}};
-  var topScript=document.createElement("script");
-  topScript.src="https://bicea.org/22/35cbdedd9c84a9d08ea0bed591ddaa75";
-  topScript.setAttribute("data-cfasync","false");
-  top.appendChild(topScript);
 }
 var intro=document.querySelector(".lead, .post-standfirst, .post-body > p.post-p, .prose > p");
 if(intro){
-  var box=document.createElement("div");
+  box=document.createElement("div");
   box.className="ps-ad ps-ad-rectangle";
   box.setAttribute("aria-label","Advertisement");
   intro.insertAdjacentElement("afterend",box);
-  window.atOptions={key:"82d046c8ab9c5f5fa48c78af5fa8a852",format:"iframe",height:250,width:300,params:{}};
-  var rectScript=document.createElement("script");
-  rectScript.src="https://bicea.org/22/82d046c8ab9c5f5fa48c78af5fa8a852";
-  rectScript.setAttribute("data-cfasync","false");
-  box.appendChild(rectScript);
-  var native=document.createElement("div");
+  native=document.createElement("div");
   native.className="ps-ad ps-ad-native";
   native.id="container-28f7ba787f36783fbfa3409ff090a7f1";
   native.setAttribute("aria-label","Advertisement");
   box.insertAdjacentElement("afterend",native);
-  var nativeScript=document.createElement("script");
-  nativeScript.src="https://bicea.org/21/28f7ba787f36783fbfa3409ff090a7f1";
-  nativeScript.async=true;
-  nativeScript.setAttribute("fetchpriority","high");
-  nativeScript.setAttribute("data-cfasync","false");
-  document.head.appendChild(nativeScript);
 }
+function loadRectangle(){
+  if(!box)return;
+  banner(box,{key:"82d046c8ab9c5f5fa48c78af5fa8a852",format:"iframe",height:250,width:300,params:{}},"https://bicea.org/22/82d046c8ab9c5f5fa48c78af5fa8a852",function(){});
+  if(native){
+    var ns=document.createElement("script");
+    ns.src="https://bicea.org/21/28f7ba787f36783fbfa3409ff090a7f1";
+    ns.async=true;ns.setAttribute("fetchpriority","high");ns.setAttribute("data-cfasync","false");
+    document.head.appendChild(ns);
+  }
+}
+if(top){
+  banner(top,{key:"35cbdedd9c84a9d08ea0bed591ddaa75",format:"iframe",height:90,width:728,params:{}},"https://bicea.org/22/35cbdedd9c84a9d08ea0bed591ddaa75",loadRectangle);
+}else loadRectangle();
 var social=document.createElement("script");
 social.src="https://bicea.org/14/a78819601f0b71214a747d6f84f78d4b";
 social.setAttribute("data-cfasync","false");
